@@ -70,7 +70,7 @@ app.use((err,req,res,next)=>{
     const message = err.message || 'Internal Server Error';
     res.status(status).send(message);
 });
-const PORT = 9972;
+const PORT = process.env.PORT || 9500;
 app.listen(PORT, () => {
     console.log(`Server is running on port http://localhost:${PORT}/api/v1/patients`);
 });
